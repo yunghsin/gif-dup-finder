@@ -1,0 +1,17 @@
+# 建置產物（exe 直接入庫，方便沒有編譯環境的人下載）
+# 若要改成不入庫 exe，取消下一行的註解
+# *.exe
+
+# 開發暫存
+*.user
+*.suo
+.vs/
+bin/
+obj/
+*.pdb
+*.cache
+
+# 系統檔
+Thumbs.db
+desktop.ini
+.DS_Store
