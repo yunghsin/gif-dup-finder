@@ -15,3 +15,6 @@ obj/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# 發佈壓縮檔（放 GitHub Releases，不入庫）
+*.zip

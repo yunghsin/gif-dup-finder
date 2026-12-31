@@ -3,6 +3,9 @@
 掃描資料夾裡所有 GIF，找出**同一個檔案存了兩次**、**重新壓縮／轉存過但畫面一模一樣**、
 以及**看起來幾乎一樣**的檔案，一鍵搬到備份資料夾或丟資源回收筒。
 
+**[⬇ 下載最新版（zip）](https://github.com/yunghsin/gif-dup-finder/releases/latest)** ｜ Windows 7 以上，內建 .NET Framework，免安裝．
+解壓後執行 `install.ps1` 就會裝好並加入資料夾右鍵。
+
 ![介面](preview.png)
 
 ## 三層比對
